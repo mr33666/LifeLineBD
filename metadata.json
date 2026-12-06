@@ -1,0 +1,6 @@
+{
+  "name": "LifeLine Bangladesh (LifeLine BD)",
+  "description": "AI-Powered Healthcare, Live Location & Emergency Management Ecosystem for Bangladesh — Connecting People, Saving Lives.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
